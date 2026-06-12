@@ -1,0 +1,6 @@
+@CloudStorageManager_HostAddress = http://localhost:5160
+
+GET {{CloudStorageManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
